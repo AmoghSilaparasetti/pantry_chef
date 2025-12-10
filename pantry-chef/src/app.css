@@ -1,0 +1,148 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+  color: rgb(0, 0, 0);
+  background-color: #ffffff;
+}
+
+*{
+  margin: 0;
+}
+
+.head
+{
+  width: 100%;
+  background: #028A12;
+  color: white;
+  padding-top: 25px;
+  padding-left: 35px;
+  padding-bottom: 25px;
+}
+
+h1{
+  font-size: 36px;
+}
+
+button{
+  border-radius: 10px;
+  border: 1px solid #003709;
+  background: rgba(25, 246, 0, 0.39);
+}
+
+.right{
+  float: right;
+}
+
+.row{
+  margin-top: 30px;
+  margin-left: 35px;
+  margin-right: 35px;
+}
+
+.container
+{
+  padding: 10px;
+}
+
+.menu-overlay {
+  position: fixed;               
+  inset: 0;                      
+  background-color: rgba(0, 0, 0, 0.6); 
+  display: flex;                 
+  align-items: center;           
+  justify-content: center;       
+  padding: 1rem;                 
+  z-index: 50;                   
+  transition: opacity 150ms ease; 
+}
+
+.menu-box {
+  background-color: white;       
+  border-radius: 0.75rem;        
+  box-shadow: 0 25px 50px -12px rgba(0,0,0,0.25); 
+  width: 100%;                   
+  max-width: 32rem;              
+  max-height: 80vh;              
+  display: flex;                 
+  flex-direction: column;        
+  transform: scale(1);           
+  transition: transform 300ms ease; 
+}
+
+.menu-header {
+  padding: 1.25rem;              
+  border-bottom: 1px solid #e5e7eb; 
+  display: flex;                 
+  justify-content: space-between;
+  align-items: center;           
+  position: sticky;              
+  top: 0;                       
+  background-color: white;       
+  border-top-left-radius: 0.75rem;  
+  border-top-right-radius: 0.75rem;
+}
+
+.menu-header-title {
+  font-size: 1.5rem;             
+  font-weight: 700;                           
+}
+
+
+.close-btn {              
+  padding: 0.25rem;              
+  transition: color 150ms ease;  
+  background-color: rgb(255, 98, 98);
+}
+
+.close-btn:hover {
+  color: #4b5563;                
+}
+
+
+.menu-body {
+  padding: 1.5rem;              
+  overflow-y: auto;              
+  flex-grow: 1;                  
+}
+
+.menu-body p.description {               
+  margin-bottom: 1rem;           
+}
+
+
+.ingredient-grid {
+  display: grid;                 
+  grid-template-columns: repeat(2, minmax(0, 1fr)); 
+  gap: 0.75rem;                  
+}
+
+@media (min-width: 640px) {      
+  .ingredient-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+
+.ingredient-btn {
+  background-color: #eef2ff;    
+  border: 1px solid #c7d2fe;    
+  color: #4338ca;                
+  padding: 0.5rem 0.75rem;       
+  border-radius: 0.5rem;         
+  font-size: 1rem;               
+  font-weight: 500;              
+  text-align: left;             
+  box-shadow: 0 1px 2px rgba(0,0,0,0.05); 
+  transition: background-color 150ms ease; 
+}
+
+.ingredient-btn:hover {
+  background-color: #e0e7ff;     
+}
+
+.empty-message {             
+  grid-column: 1 / -1;           
+  padding: 1rem 0;               
+  text-align: center;              
+  border-radius: 0.5rem;         
+}
